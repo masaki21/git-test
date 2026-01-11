@@ -1,2 +1,4 @@
 .dotfile
 .DS_Store
+*.md
+ignore_dir/*
